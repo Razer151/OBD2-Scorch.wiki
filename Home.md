@@ -10,7 +10,7 @@ Currently, these actions are:
 * connecting to the car 
 
 
-![](https://github.com/Razer151/OBD2-Scorch/blob/main/web/img/2.png)
+![](https://github.com/Razer151/OBD2-Scorch/blob/main/web/img/usualDemo.png)
 
 
 I plan to add support in the future for custom RPM triggers tied to custom voice lines. 
