@@ -1,6 +1,6 @@
 # Welcome to the OBD2-Scorch wiki!
 
-This personal project was designed to make an interactive engine interface for your car!
+This personal project was designed to make an interactive scifi engine interface for your car!
 
 # Functions:
 The HUD is designed to appear futuristic and includes support for voice lines triggered by certain actions. 
