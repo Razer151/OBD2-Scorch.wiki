@@ -10,6 +10,9 @@ Currently, these actions are:
 * connecting to the car 
 
 
+![](https://github.com/Razer151/OBD2-Scorch/blob/main/web/img/2.png)
+
+
 I plan to add support in the future for custom RPM triggers tied to custom voice lines. 
 Currently, the voice lines are from TitanFall 2 and the RPM triggers are mapped to a Subaru WRX STI. 
 
